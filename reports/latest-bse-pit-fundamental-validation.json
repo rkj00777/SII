@@ -1,47 +1,12 @@
 {
   "status": "OK",
   "validation_type": "BSE_PIT_fundamental_selection",
-  "window": "2019-2024",
-  "candidate_observations": 35000,
-  "selected_observations": 63,
-  "fundamental_coverage_rate": 0.0018,
-  "selected_hit_100_rate": 0.2698412698412698,
-  "candidate_hit_100_rate": 0.3554285714285714,
-  "selection_lift_100": 0.759199714183637,
-  "independent_era_falsification": [
-    {
-      "era": "2019-2020",
-      "selected_observations": 0,
-      "candidate_observations": 12000,
-      "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.43783333333333335,
-      "selection_lift_100": null
-    },
-    {
-      "era": "2021-2022",
-      "selected_observations": 0,
-      "candidate_observations": 12000,
-      "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.3269166666666667,
-      "selection_lift_100": null
-    },
-    {
-      "era": "2023-2024",
-      "selected_observations": 63,
-      "candidate_observations": 11000,
-      "selected_hit_100_rate": 0.2698412698412698,
-      "candidate_hit_100_rate": 0.29663636363636364,
-      "selection_lift_100": 0.9096702323793957
-    }
-  ],
-  "independent_era_positive_lifts": 0,
+  "candidate_observations": 35500,
+  "selected_observations": 0,
+  "fundamental_coverage_rate": 0.0,
   "symbols_considered": 100,
-  "symbols_with_metrics": 16,
-  "lookahead_checks": {
-    "filing_available_at_lte_decision": true,
-    "future_revisions_excluded": true,
-    "price_entry_after_rebalance": true
-  },
+  "symbols_with_metrics": 0,
+  "reason": "BSE PIT reconstruction produced no observations at the 70% evidence threshold.",
   "production_ready": false,
-  "source": "BSE + NSE public historical financial-result/XBRL filings + NSE historical prices; true filing-timestamp PIT"
+  "fallback_track": "HF_CC0_RECONSTRUCTED"
 }
