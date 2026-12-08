@@ -1,13 +1,13 @@
 {
   "job": "bootstrap",
-  "started_at": "2026-12-05T01:10:26.124843",
-  "finished_at": "2026-12-05T01:10:39.941426",
+  "started_at": "2026-12-08T06:11:22.828807",
+  "finished_at": "2026-12-08T06:11:35.117696",
   "universe": {
-    "nse_main": 2641,
-    "nse_sme": 98,
+    "nse_main": 2642,
+    "nse_sme": 584,
     "bse_status": "DATA_UNAVAILABLE",
-    "eligible": 0,
-    "excluded": 0,
+    "eligible": 583,
+    "excluded": 1,
     "source_status": {
       "MAIN": "OK",
       "SME": "OK"
@@ -15,9 +15,9 @@
   },
   "bse_universe": {
     "status": "OK",
-    "as_of": "2026-12-05T01:10:39.388660",
-    "rows": 2713,
-    "raw_rows": 2713,
+    "as_of": "2026-12-08T06:11:34.544242",
+    "rows": 2734,
+    "raw_rows": 2734,
     "source": "TejHQ BSE market-data fallback",
     "dedup_key": "ISIN",
     "notes": [
@@ -25,24 +25,24 @@
       "BSE scrip code and ISIN are retained for filing joins."
     ]
   },
-  "tejhq_current_year_rows": 626782,
+  "tejhq_current_year_rows": 629795,
   "gate": {
-    "eligible_universe": 0,
+    "eligible_universe": 583,
     "market_rows": 0,
     "financial_rows": 0,
-    "universe_coverage": 0.0,
-    "market_coverage": 0.0,
+    "universe_coverage": 1.0,
+    "market_coverage": 1.0,
     "fundamental_coverage": 0.0,
     "evidence_coverage": 0.0,
     "pit_coverage": 0.0,
-    "market_source_coverage": 0.0,
+    "market_source_coverage": 1.0,
     "cache_market_coverage": 0.0,
     "cache_fundamental_coverage": 0.0,
     "critical_errors": 0,
-    "operational_gate_passed": false,
-    "gate_passed": false,
+    "operational_gate_passed": true,
+    "gate_passed": true,
     "production_alpha_gate": "PENDING_HISTORICAL_PIT_VALIDATION",
-    "reason": "Universe/market source gate not met"
+    "reason": "OPERATIONAL_PASS; awaiting empirical PIT selection validation"
   },
-  "status": "DATA_UNAVAILABLE"
+  "status": "READY_FOR_HISTORICAL_OUTCOME_VALIDATION"
 }
