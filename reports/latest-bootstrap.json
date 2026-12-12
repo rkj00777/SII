@@ -1,12 +1,12 @@
 {
   "job": "bootstrap",
-  "started_at": "2026-12-10T07:47:49.049401",
-  "finished_at": "2026-12-10T07:48:00.938452",
+  "started_at": "2026-12-12T09:50:40.490609",
+  "finished_at": "2026-12-12T09:50:52.245947",
   "universe": {
-    "nse_main": 2646,
-    "nse_sme": 583,
+    "nse_main": 2648,
+    "nse_sme": 584,
     "bse_status": "DATA_UNAVAILABLE",
-    "eligible": 582,
+    "eligible": 583,
     "excluded": 1,
     "source_status": {
       "MAIN": "OK",
@@ -15,9 +15,9 @@
   },
   "bse_universe": {
     "status": "OK",
-    "as_of": "2026-12-10T07:48:00.431322",
-    "rows": 2730,
-    "raw_rows": 2730,
+    "as_of": "2026-12-12T09:50:51.309081",
+    "rows": 2714,
+    "raw_rows": 2714,
     "source": "TejHQ BSE market-data fallback",
     "dedup_key": "ISIN",
     "notes": [
@@ -25,9 +25,9 @@
       "BSE scrip code and ISIN are retained for filing joins."
     ]
   },
-  "tejhq_current_year_rows": 635798,
+  "tejhq_current_year_rows": 641804,
   "gate": {
-    "eligible_universe": 582,
+    "eligible_universe": 583,
     "market_rows": 0,
     "financial_rows": 0,
     "universe_coverage": 1.0,
