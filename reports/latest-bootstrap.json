@@ -1,12 +1,12 @@
 {
   "job": "bootstrap",
-  "started_at": "2026-12-17T00:27:57.648649",
-  "finished_at": "2026-12-17T00:28:11.284311",
+  "started_at": "2026-12-17T22:21:58.664936",
+  "finished_at": "2026-12-17T22:22:13.824220",
   "universe": {
-    "nse_main": 2656,
-    "nse_sme": 587,
+    "nse_main": 2658,
+    "nse_sme": 588,
     "bse_status": "DATA_UNAVAILABLE",
-    "eligible": 586,
+    "eligible": 587,
     "excluded": 1,
     "source_status": {
       "MAIN": "OK",
@@ -15,7 +15,7 @@
   },
   "bse_universe": {
     "status": "OK",
-    "as_of": "2026-12-17T00:28:10.504188",
+    "as_of": "2026-12-17T22:22:11.732682",
     "rows": 2678,
     "raw_rows": 2678,
     "source": "TejHQ BSE market-data fallback",
@@ -27,7 +27,7 @@
   },
   "tejhq_current_year_rows": 555140,
   "gate": {
-    "eligible_universe": 586,
+    "eligible_universe": 587,
     "market_rows": 0,
     "financial_rows": 0,
     "universe_coverage": 1.0,
