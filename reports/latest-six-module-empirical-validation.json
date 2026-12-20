@@ -25,11 +25,11 @@
     "industry_catalyst": {
       "historical_status": "NOT_VALIDATED_LOW_EVIDENCE",
       "source": "NSE corporate-announcements API",
-      "selected_observations_tested": 50,
-      "evidence_rate": 0.08,
-      "catalyst_positive_100pct_rate": 0.0,
-      "base_selected_100pct_rate": 0.32,
-      "catalyst_lift_100": 0.0,
+      "selected_observations_tested": 87,
+      "evidence_rate": 0.5172413793103449,
+      "catalyst_positive_100pct_rate": 0.24444444444444444,
+      "base_selected_100pct_rate": 0.26436781609195403,
+      "catalyst_lift_100": 0.9246376811594202,
       "lookahead_rule": "announcement dissemination timestamp <= decision timestamp"
     }
   },
@@ -38,9 +38,9 @@
   "module_coverage": 0.8333333333333334,
   "sixth_module_historical_evidence_available": false,
   "pit_selector_status": "OK",
-  "selected_observations": 50,
-  "fundamental_coverage_rate": 0.0014285714285714286,
-  "selection_lift_100": 0.9003215434083601,
+  "selected_observations": 87,
+  "fundamental_coverage_rate": 0.0024857142857142855,
+  "selection_lift_100": 0.7438001256606424,
   "independent_eras": [
     {
       "era": "2019-2020",
@@ -60,11 +60,11 @@
     },
     {
       "era": "2023-2024",
-      "selected_observations": 50,
+      "selected_observations": 87,
       "candidate_observations": 11000,
-      "selected_hit_100_rate": 0.32,
+      "selected_hit_100_rate": 0.26436781609195403,
       "candidate_hit_100_rate": 0.29663636363636364,
-      "selection_lift_100": 1.0787618755746247
+      "selection_lift_100": 0.8912185035278867
     }
   ],
   "lookahead_clean": true,

@@ -3,11 +3,11 @@
   "validation_type": "BSE_PIT_fundamental_selection",
   "window": "2019-2024",
   "candidate_observations": 35000,
-  "selected_observations": 50,
-  "fundamental_coverage_rate": 0.0014285714285714286,
-  "selected_hit_100_rate": 0.32,
+  "selected_observations": 87,
+  "fundamental_coverage_rate": 0.0024857142857142855,
+  "selected_hit_100_rate": 0.26436781609195403,
   "candidate_hit_100_rate": 0.3554285714285714,
-  "selection_lift_100": 0.9003215434083601,
+  "selection_lift_100": 0.7438001256606424,
   "independent_era_falsification": [
     {
       "era": "2019-2020",
@@ -27,16 +27,16 @@
     },
     {
       "era": "2023-2024",
-      "selected_observations": 50,
+      "selected_observations": 87,
       "candidate_observations": 11000,
-      "selected_hit_100_rate": 0.32,
+      "selected_hit_100_rate": 0.26436781609195403,
       "candidate_hit_100_rate": 0.29663636363636364,
-      "selection_lift_100": 1.0787618755746247
+      "selection_lift_100": 0.8912185035278867
     }
   ],
-  "independent_era_positive_lifts": 1,
+  "independent_era_positive_lifts": 0,
   "symbols_considered": 100,
-  "symbols_with_metrics": 15,
+  "symbols_with_metrics": 25,
   "lookahead_checks": {
     "filing_available_at_lte_decision": true,
     "future_revisions_excluded": true,
