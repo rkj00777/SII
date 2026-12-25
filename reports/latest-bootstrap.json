@@ -1,7 +1,7 @@
 {
   "job": "bootstrap",
-  "started_at": "2026-12-24T23:10:04.517964",
-  "finished_at": "2026-12-24T23:10:17.523605",
+  "started_at": "2026-12-25T23:07:20.002827",
+  "finished_at": "2026-12-25T23:07:33.465378",
   "universe": {
     "nse_main": 2663,
     "nse_sme": 591,
@@ -15,7 +15,7 @@
   },
   "bse_universe": {
     "status": "OK",
-    "as_of": "2026-12-24T23:10:15.664966",
+    "as_of": "2026-12-25T23:07:32.187101",
     "rows": 2678,
     "raw_rows": 2678,
     "source": "TejHQ BSE market-data fallback",
