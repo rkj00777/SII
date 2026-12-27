@@ -3,18 +3,18 @@
   "validation_type": "BSE_PIT_fundamental_selection",
   "window": "2019-2024",
   "candidate_observations": 35000,
-  "selected_observations": 87,
-  "fundamental_coverage_rate": 0.0024857142857142855,
-  "selected_hit_100_rate": 0.26436781609195403,
-  "candidate_hit_100_rate": 0.3554285714285714,
-  "selection_lift_100": 0.7438001256606424,
+  "selected_observations": 96,
+  "fundamental_coverage_rate": 0.002742857142857143,
+  "selected_hit_100_rate": 0.22916666666666666,
+  "candidate_hit_100_rate": 0.3586,
+  "selection_lift_100": 0.6390593047034765,
   "independent_era_falsification": [
     {
       "era": "2019-2020",
       "selected_observations": 0,
       "candidate_observations": 12000,
       "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.43783333333333335,
+      "candidate_hit_100_rate": 0.4415833333333333,
       "selection_lift_100": null
     },
     {
@@ -22,21 +22,21 @@
       "selected_observations": 0,
       "candidate_observations": 12000,
       "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.3269166666666667,
+      "candidate_hit_100_rate": 0.3298333333333333,
       "selection_lift_100": null
     },
     {
       "era": "2023-2024",
-      "selected_observations": 87,
+      "selected_observations": 96,
       "candidate_observations": 11000,
-      "selected_hit_100_rate": 0.26436781609195403,
-      "candidate_hit_100_rate": 0.29663636363636364,
-      "selection_lift_100": 0.8912185035278867
+      "selected_hit_100_rate": 0.22916666666666666,
+      "candidate_hit_100_rate": 0.2994545454545455,
+      "selection_lift_100": 0.7652803076300343
     }
   ],
   "independent_era_positive_lifts": 0,
   "symbols_considered": 100,
-  "symbols_with_metrics": 25,
+  "symbols_with_metrics": 22,
   "lookahead_checks": {
     "filing_available_at_lte_decision": true,
     "future_revisions_excluded": true,

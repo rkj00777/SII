@@ -25,11 +25,11 @@
     "industry_catalyst": {
       "historical_status": "NOT_VALIDATED_LOW_EVIDENCE",
       "source": "NSE corporate-announcements API",
-      "selected_observations_tested": 87,
-      "evidence_rate": 0.5172413793103449,
-      "catalyst_positive_100pct_rate": 0.24444444444444444,
-      "base_selected_100pct_rate": 0.26436781609195403,
-      "catalyst_lift_100": 0.9246376811594202,
+      "selected_observations_tested": 96,
+      "evidence_rate": 0.5625,
+      "catalyst_positive_100pct_rate": 0.18518518518518517,
+      "base_selected_100pct_rate": 0.22916666666666666,
+      "catalyst_lift_100": 0.8080808080808081,
       "lookahead_rule": "announcement dissemination timestamp <= decision timestamp"
     }
   },
@@ -38,16 +38,16 @@
   "module_coverage": 0.8333333333333334,
   "sixth_module_historical_evidence_available": false,
   "pit_selector_status": "OK",
-  "selected_observations": 87,
-  "fundamental_coverage_rate": 0.0024857142857142855,
-  "selection_lift_100": 0.7438001256606424,
+  "selected_observations": 96,
+  "fundamental_coverage_rate": 0.002742857142857143,
+  "selection_lift_100": 0.6390593047034765,
   "independent_eras": [
     {
       "era": "2019-2020",
       "selected_observations": 0,
       "candidate_observations": 12000,
       "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.43783333333333335,
+      "candidate_hit_100_rate": 0.4415833333333333,
       "selection_lift_100": null
     },
     {
@@ -55,16 +55,16 @@
       "selected_observations": 0,
       "candidate_observations": 12000,
       "selected_hit_100_rate": null,
-      "candidate_hit_100_rate": 0.3269166666666667,
+      "candidate_hit_100_rate": 0.3298333333333333,
       "selection_lift_100": null
     },
     {
       "era": "2023-2024",
-      "selected_observations": 87,
+      "selected_observations": 96,
       "candidate_observations": 11000,
-      "selected_hit_100_rate": 0.26436781609195403,
-      "candidate_hit_100_rate": 0.29663636363636364,
-      "selection_lift_100": 0.8912185035278867
+      "selected_hit_100_rate": 0.22916666666666666,
+      "candidate_hit_100_rate": 0.2994545454545455,
+      "selection_lift_100": 0.7652803076300343
     }
   ],
   "lookahead_clean": true,
